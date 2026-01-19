@@ -1,0 +1,39 @@
+# Advanced Dialogue State Tracking - Requirements
+
+# Core dependencies
+fastapi>=0.104.1
+uvicorn[standard]>=0.24.0
+pydantic>=2.5.0
+
+# Testing
+pytest>=7.4.3
+pytest-asyncio>=0.21.1
+pytest-cov>=4.1.0
+
+# Data handling and validation
+dataclasses-json>=0.6.3
+python-dateutil>=2.8.2
+
+# Optional: Advanced NLP libraries (uncomment if needed)
+# spacy>=3.7.0
+# transformers>=4.35.0
+# torch>=2.1.0
+# numpy>=1.24.0
+# scikit-learn>=1.3.0
+
+# Development tools
+black>=23.11.0
+flake8>=6.1.0
+mypy>=1.7.0
+pre-commit>=3.5.0
+
+# Documentation
+mkdocs>=1.5.3
+mkdocs-material>=9.4.0
+
+# Web interface dependencies
+jinja2>=3.1.2
+python-multipart>=0.0.6
+
+# Logging and monitoring
+structlog>=23.2.0
